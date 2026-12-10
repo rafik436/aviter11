@@ -89,7 +89,7 @@ src="https://www.facebook.com/tr?id=1711938393617400&ev=PageView&noscript=1"
 
       <!-- Replace YOUR_CHANNEL_USERNAME with your actual Telegram channel username/link. -->
       <a class="cta" id="telegramJoin" href="https://t.me/+z6gaCqEZ8HhmNzc1" target="_blank" rel="noopener">
-        <span class="telegram">➤</span> MSG NOW <span class="arrow">→</span>
+        <span class="telegram">➤</span> join now  <span class="arrow">→</span>
       </a>
       <div class="status" id="redirectStatus">STATUS: <b>READY</b> &nbsp;·&nbsp; AUTO-REDIRECT IN <b id="countdown">5</b> SECONDS</div>
 
@@ -121,13 +121,13 @@ src="https://www.facebook.com/tr?id=1711938393617400&ev=PageView&noscript=1"
     </div>
   </main>
 <script>
-    // Automatically open the Telegram channel after 50 seconds.
+    // Automatically open the Telegram channel after 5 seconds.
   // Replace YOUR_CHANNEL_USERNAME in the button URL with your real channel link.
     (function () {
       const joinButton = document.getElementById('telegramJoin');
       const countdown = document.getElementById('countdown');
       if (!joinButton || !countdown) return;
-      let secondsLeft = 50;
+      let secondsLeft = 5;
       const timer = window.setInterval(function () {
         secondsLeft -= 1;
         countdown.textContent = secondsLeft;
